@@ -127,6 +127,14 @@
    "notiz": "Fünf Phasen auf dem Zeitstrahl, je Phase zwei Klicks: erst oben Studierende, dann unten Lehrende und Hochschulen. Kernaussage zum Schluss mündlich: Studierende waren den Lehrenden meist voraus. Hinweis zu den Zahlen: 86 % (2024) ist eine weltweite Studierendenbefragung des Digital Education Council, 66 % (2024) und 92 % (2025) stammen aus der UK-Befragung von HEPI. Details: 30.11.2022 ChatGPT startet frei, rund 1 Mio. Nutzende in fünf Tagen (HFD, christos.studio). Anfang 2023 erste Diskussionspapiere; Oxford und Cambridge verbieten zunächst, lockern später (Essays bleiben verboten). Etwa zwei Drittel an der Hochschule Darmstadt nutzten oder testeten ChatGPT; Nutzung für Textformulierung, Sprachoptimierung, Debugging. Mitte 2023 Russell Group mit Prinzipien, Uni Hohenheim Leitfaden (März 2023); Richtlinien zuerst für die Lehre. Ende 2023 bis 2024: Top-100-US-Unis offen und vorsichtig, kein Verbot; Empfehlung KI akzeptieren, Lernziele anpassen, Detektoren nicht vertrauen. Global 71,4 % hatten ChatGPT genutzt (IZA), DEC 2024: 86 %. Debatte wandert zu KI-Kompetenz. 2025 HEPI UK: 92 % nutzen KI (2024: 66 %), 88 % für Prüfungsleistungen (53 %), 18 % übernehmen KI-Text direkt, nur 36 % mit Unterstützung der Hochschule. Lehrende: 17 % fortgeschritten, 61 % nutzten KI, 88 % davon minimal; gut gerüstet 18 % auf 42 %. IZA Elite-College: über 80 % nutzen KI, explizite Verbote senken die Nutzungsabsicht um 39 Prozentpunkte. 2026: KI-Lab des HFD, GPT-6-Familie (Sept.). Madagaskar-Falle (Sommer 2026): Geschichtsprofessor Jason Gibson, Alcorn State University, versteckte in weißer Schrift eine Anweisung; 32 von 35 Studierenden übernahmen sie. Ein Treffer ist ein Hinweis, kein Beweis. Washington State (Feb. 2026) und Curtin (1.1.2026) schalten den Turnitin-KI-Detektor ab (Anbieterblog); Newby v. Adelphi: Score allein belegt keinen Verstoß. Quellenlage am besten für USA, UK, Deutschland. Viele Quellen sind Medienberichte oder Anbieterblogs, Originalstudien vor dem Vortrag prüfen."
   },
   {
+   "typ": "frage",
+   "fragen": [
+    "*Schätze mal:*\nWie viel Prozent der Studierenden\nin Deutschland nutzen *KI im Studium*?"
+   ],
+   "klein": true,
+   "notiz": "Schätzfrage. Danach die Live-Umfrage mit QR-Code, dann die Auflösung. Plan B: Wenn der Chat still bleibt, selbst eine Antwort vorschlagen und per Handzeichen in der Kamera abstimmen lassen."
+  },
+  {
    "typ": "umfrage",
    "id": "umfrage2",
    "iframe": "<iframe data-umfrage src=\"https://aiandbeyond-beate.github.io/umfrage/live.html?r=CJ5D&frage=2&einbetten=1\" style=\"position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent;z-index:5\" allowtransparency=\"true\" title=\"Live-Umfrage CJ5D Frage 2\"></iframe>",
@@ -134,7 +142,6 @@
   },
   {
    "typ": "raster",
-   "schaetzfrage": "*Schätze mal:*\nWie viel Prozent der Studierenden\nin Deutschland nutzen *KI im Studium*?",
    "titel": "So nutzen wir KI heute *in Deutschland*",
    "zahl": 92,
    "hervorgehoben": 58,
@@ -426,12 +433,6 @@
    "notiz": "Klick 1 schaltet den Fernseher ein, das Video startet (YouTube, ab Sekunde 0). Läuft nur, wenn das Deck über den Starter (Deck_starten.bat) oder eine Webadresse geöffnet wird, nicht per Doppelklick auf die Datei."
   },
   {
-   "typ": "netz",
-   "label": "Diskussion",
-   "satz": "Jetzt du:\n*Cheat oder Chance?*",
-   "notiz": "Diskussion, Minute 40 bis 60. Offene Runde statt klassischem Q&A. Chat, Hand heben, Moderation. Thesen wirken lassen, Lehrende und Studierende ins Gespräch bringen."
-  },
-  {
    "typ": "kontakt",
    "zeile1": "Bleib in Kontakt",
    "zeile1_px": 112,
@@ -457,6 +458,12 @@
     ]
    ],
    "notiz": "Abschluss. Kontaktdaten stehen auf der Folie. Klick 1: Kontaktkarten entstehen aus den Händen. Klick 2: Lass uns in Kontakt bleiben."
+  },
+  {
+   "typ": "netz",
+   "label": "Diskussion",
+   "satz": "Jetzt du:\n*Cheat oder Chance?*",
+   "notiz": "Diskussion, Minute 40 bis 60. Offene Runde statt klassischem Q&A. Chat, Hand heben, Moderation. Thesen wirken lassen, Lehrende und Studierende ins Gespräch bringen."
   }
  ]
 }
