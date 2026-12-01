@@ -1939,9 +1939,9 @@ window.__EFFEKTE.push(function (TYP) {
     } catch (e) {} };
   function naviTon() {
     if (window.__pruef) return; try { const A = ctx(), t = A.currentTime;
-      stoss(A, t + 1.0, .35, 'lowpass', 600, .8, .25);                                   // Aufprall
-      stoss(A, t + 1.0, .5, 'highpass', 4500, 1, .14);                                    // Splittern
-      [3100, 4200, 5300, 3700, 6100, 4800].forEach((f, k) => ton(A, t + 1.02 + k * .045 + Math.random() * .03, f, f * .97, .35, .03, 'triangle'));   // Glasklirren
+      stoss(A, t + 0.8, .35, 'lowpass', 600, .8, .25);                                   // Aufprall
+      stoss(A, t + 0.8, .5, 'highpass', 4500, 1, .14);                                    // Splittern
+      [3100, 4200, 5300, 3700, 6100, 4800].forEach((f, k) => ton(A, t + 0.82 + k * .045 + Math.random() * .03, f, f * .97, .35, .03, 'triangle'));   // Glasklirren
       [1.6, 2.1, 2.4, 2.7].forEach((v) => { for (let k = 0; k < 3; k++) stoss(A, t + v + k * .05, .12, 'bandpass', 2500 + Math.random() * 1500, .8, .09); });   // Papierrascheln
     } catch (e) {}
   }
