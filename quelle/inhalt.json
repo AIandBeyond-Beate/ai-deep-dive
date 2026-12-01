@@ -449,6 +449,7 @@
    "sofort": true,
    "bild": "notebooklm.webp",
    "seite": "rechts",
+   "link": "https://notebook.google.com/notebook/8e7274c5-758f-47cd-b6ce-917105b3e732",
    "titel": "NotebookLM\n*Lernen aus deinen Unterlagen*",
    "unter": "Und so sieht es aus.",
    "text": "Hier ist das Lernen deutlich besser strukturiert: Mit den Funktionen im Studio-Bereich baust du dir dein Lernen selbst auf.",
@@ -459,7 +460,7 @@
    "punkte_einzeln": true,
    "hinweis": "Kostenfrei. Hochschulkonto vor Privatkonto.\nAntworten immer prüfen.",
    "quelle": "Bild: eigener Screenshot NotebookLM, neues leeres Notebook (Dezember 2026)",
-   "notiz": "Lernbegleiter 3 von 3. Danach Live-Demo in NotebookLM: Studio-Bereich zeigen (Quiz, Karteikarten, Mindmap, Audio-Zusammenfassung)."
+   "notiz": "Lernbegleiter 3 von 3. Klick aufs Bild öffnet dein Notebook in einem neuen Tab, die Folie bleibt stehen. Danach Live-Demo in NotebookLM: Studio-Bereich zeigen (Quiz, Karteikarten, Mindmap, Audio-Zusammenfassung)."
   },
   {
    "typ": "raw",
