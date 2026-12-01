@@ -299,24 +299,72 @@
    "notiz": "Eisberg: Oben die fertige Hausarbeit, das sieht man. Klick 2: Tauchgang, darunter liegt, was eine Prüfung eigentlich zeigen soll: Verständnis, Denkweg, Quellen, Entscheidungen, Reflexion. Danach die Belege: FernUni Hagen (Zitate erfunden) und die Lernstudien. (Entwurf, Texte bitte prüfen.)"
   },
   {
+   "typ": "stempel",
+   "titel": "Was wir heute *prüfen*",
+   "sub": "Sechs klassische Formate im Test",
+   "stempel": "KI kann das",
+   "karten": [
+    {
+     "titel": "Hausarbeit",
+     "text": "Zehn Seiten zu einem Thema"
+    },
+    {
+     "titel": "Multiple Choice",
+     "text": "Die richtige Antwort ankreuzen"
+    },
+    {
+     "titel": "Erörterung",
+     "text": "Pro und Contra abwägen"
+    },
+    {
+     "titel": "Übersetzung",
+     "text": "Ein Text in eine andere Sprache"
+    },
+    {
+     "titel": "Programmieren",
+     "text": "Eine Funktion nach Vorgabe"
+    },
+    {
+     "titel": "Referat",
+     "text": "Folien und zehn Minuten Vortrag"
+    }
+   ],
+   "titel2": "Was *dann* zählt",
+   "neu": [
+    {
+     "tag": "Format 1",
+     "titel": "Gespräch",
+     "text": "Erklär mir, wie du darauf gekommen bist.",
+     "unten": "Verstehen wird hörbar."
+    },
+    {
+     "tag": "Format 2",
+     "titel": "Werkstück",
+     "text": "Etwas, das in der echten Welt funktionieren muss.",
+     "unten": "Ergebnis statt Text."
+    },
+    {
+     "tag": "Format 3",
+     "titel": "Prozess",
+     "text": "Wie du mit KI gearbeitet hast, ist die Leistung.",
+     "unten": "Weg statt Abgabe."
+    }
+   ],
+   "fazit": "Die Frage ist nicht mehr: *Hast du es gemacht?* Sondern: *Hast du es verstanden?*",
+   "notiz": "Beim Aufruf: sechs klassische Prüfungsformate. Klick 1: Der Scanner läuft drüber, auf jede Karte kommt der Stempel KI kann das. Klick 2: Die Karten fallen weg, es erscheint Was dann zählt mit Gespräch, Werkstück und Prozess. Klick 3: Fazit. Danach die zwei Belege (Hagen und Lernstudien)."
+  },
+  {
    "typ": "raw",
    "schritte": 2,
    "html": "<div class=\"abs kopf lang\" data-s=\"0\"><h1>Die Hausarbeit zeigt nicht mehr, <em>was jemand weiß</em></h1></div>\n<div class=\"abs sub\" data-s=\"0\" style=\"top:300px\">Zwei Belege: Ein Experiment mit KI-Hausarbeiten und unsere Lernstudien von vorhin</div>\n<div class=\"gk\" data-s=\"0\" style=\"left:130px;top:375px;width:815px;height:480px;padding:22px 28px;--d:0.00s;border-color:#8FB3FF;box-shadow:inset 8px 0 0 #8FB3FF;background:rgba(79,134,247,.26)\"><div class=\"tg\" style=\"font-size:20px;margin-bottom:6px;color:#8FB3FF;font-weight:600\">FernUni Hagen, Mai 2026</div><p style=\"margin-top:12px;font-size:24px;font-weight:500;line-height:1.3;color:#F4F1FA\">4 Hausarbeiten, komplett von KI geschrieben. Kein Thema vorgegeben, keine inhaltlichen Eingriffe.</p><div style=\"margin-top:14px\"><div style=\"font-weight:800;font-size:36px;line-height:1.05;color:#8FB3FF;text-shadow:0 0 22px rgba(0,0,0,.35);white-space:nowrap\">gut genug, um mindestens zu bestehen</div><p style=\"margin-top:2px;font-size:22px;font-weight:400;line-height:1.3;color:var(--lav-200)\">Urteil des Prüfers</p></div><div style=\"margin-top:14px\"><div style=\"font-weight:800;font-size:36px;line-height:1.05;color:#8FB3FF;text-shadow:0 0 22px rgba(0,0,0,.35);white-space:nowrap\">63 von 101</div><p style=\"margin-top:2px;font-size:22px;font-weight:400;line-height:1.3;color:var(--lav-200)\">Quellen nahezu fehlerfrei</p></div><div style=\"margin-top:14px\"><div style=\"font-weight:800;font-size:36px;line-height:1.05;color:#8FB3FF;text-shadow:0 0 22px rgba(0,0,0,.35);white-space:nowrap\">15 von 56</div><p style=\"margin-top:2px;font-size:22px;font-weight:400;line-height:1.3;color:var(--lav-200)\">wörtlichen Zitaten prüfbar, der Rest erfunden</p></div></div>\n<div class=\"gk\" data-s=\"1\" style=\"left:975px;top:375px;width:815px;height:480px;padding:22px 28px;--d:0.00s;border-color:#B48CFF;box-shadow:inset 8px 0 0 #B48CFF;background:rgba(123,63,242,.32)\"><div class=\"tg\" style=\"font-size:20px;margin-bottom:6px;color:#B48CFF;font-weight:600\">Was bei der Arbeit mit KI im Kopf bleibt</div><p style=\"margin-top:12px;font-size:24px;font-weight:500;line-height:1.3;color:#F4F1FA\">Mit ChatGPT üben: besser beim Üben, aber im Test ohne KI</p><div style=\"margin-top:14px\"><div style=\"font-weight:800;font-size:36px;line-height:1.05;color:#B48CFF;text-shadow:0 0 22px rgba(0,0,0,.35);white-space:nowrap\">-17 %</div><p style=\"margin-top:2px;font-size:22px;font-weight:400;line-height:1.3;color:var(--lav-200)\">schlechter als die Buch-Gruppe (Bastani, PNAS 2025)</p></div><p style=\"margin-top:12px;font-size:24px;font-weight:500;line-height:1.3;color:#F4F1FA\">Eigenen Essay mit ChatGPT geschrieben (MIT, Sitzung 3)</p><div style=\"margin-top:14px\"><div style=\"font-weight:800;font-size:36px;line-height:1.05;color:#B48CFF;text-shadow:0 0 22px rgba(0,0,0,.35);white-space:nowrap\">67 %</div><p style=\"margin-top:2px;font-size:22px;font-weight:400;line-height:1.3;color:var(--lav-200)\">konnten korrekt zitieren, ohne Hilfe 89 %</p></div></div>\n<div class=\"abs glas xg\" data-s=\"2\" style=\"left:130px;top:878px;text-transform:none;font-weight:600;font-size:28px;white-space:normal;width:1660px;height:auto;padding:14px 30px;line-height:1.3;letter-spacing:.02em;background:rgba(167,6,173,.55);border-color:#E14BE8;box-shadow:0 0 40px rgba(225,75,232,.5)\"><span>Das Ergebnis sieht gut aus. <b style=\"color:#F6CCFB\">Was die Person verstanden hat, sieht man nicht.</b></span></div>\n<div class=\"quelle lang\" data-s=\"0\">Quellen: FernUniversität in Hagen (12.05.2026), Bastani et al. (PNAS 2025), Kosmyna et al. (2025, arXiv 2506.08872). Hinweis: Hagen-Experiment nur 4 Arbeiten, ein Prüfer, Pressebericht. Das KI-Modell ist nicht genannt. MIT ist ein Preprint.</div>\n",
    "notiz": "Beleg zu These 1. Experiment FernUniversität in Hagen (Pressebericht vom 12.05.2026): Benedikt Engelmeier, Soziologie, ließ vier Hausarbeiten aus echten Modulen (drei Master, ein Bachelor) von einer KI schreiben. Er gab kein Thema vor und griff inhaltlich nicht ein, er schrieb nur genaue Prompts aus öffentlichen Modulinfos und einem Leitfaden zum wissenschaftlichen Schreiben. Sein Urteil: gut genug, um mindestens zu bestehen. Von 101 Quellen im Literaturverzeichnis waren 63 nahezu fehlerfrei. Von 56 wörtlichen Zitaten ließen sich nur 15 belegen, der Rest wirkt plausibel, ist aber erfunden. Er folgert: Die Hausarbeit misst Fachkompetenz nicht mehr verlässlich, und jedes Zitat zu prüfen ist ein unrealistischer Aufwand. Einschränkungen: nur vier Arbeiten, keine formale Benotung, ein Prüfer, das Modell ist nicht genannt. Dazu aus unseren Folien: Bastani (mit ChatGPT üben, im Test ohne KI 17 % schlechter) und MIT (Sitzung 3: 67 % der ChatGPT-Gruppe konnten korrekt zitieren, ohne Hilfe 89 %). Aussage: Was als Produkt gut aussieht, sagt wenig darüber, was im Kopf angekommen ist. Hinweis: Die Hochschulforum-Digitalisierung-Teilnehmenden beschrieben es so, dass ein sprachlich schwacher, aber intellektuell tiefer Text schlechter bewertet wird als ein KI-geglätteter (Workshop-Report University:Future Festival 2026). Das ist eine Stimme aus einem Workshop, kein Messergebnis. Überleitung: Wie prüfen wir künftig?"
   },
   {
-   "typ": "zerfall",
-   "titel": "Prüfungsformate *von heute*",
-   "kopfzeile": "Typische Prüfungsleistungen im Studium",
-   "zeilen": [
-    "Hausarbeit, 15 Seiten",
-    "Essay zu einer Leitfrage",
-    "Zusammenfassung eines Fachtexts",
-    "Literaturverzeichnis",
-    "Referat mit Handout"
+   "typ": "frage",
+   "fragen": [
+    "Was prüfen wir, wenn das *Produkt*\nnichts mehr beweist?"
    ],
-   "frage": "Was prüfen wir, wenn das *Produkt*\nnichts mehr beweist?",
-   "notiz": "Die Liste löst sich auf: Diese Formate kann KI heute liefern. Dann die Frage, was wir stattdessen prüfen. Überleitung zum 3P-Modell. (Entwurf, Zeilen bitte prüfen.)"
+   "notiz": "Die Frage aus den Belegen: Wenn die Abgabe nichts mehr über das Verstehen sagt, was prüfen wir dann? Überleitung zum 3P-Modell."
   },
   {
    "typ": "raw",
