@@ -463,20 +463,6 @@
    "notiz": "Beim Aufruf tippt sich Prompt 2 (Fragen-Coach) ins Eingabefeld. Platzhalter in Magenta. Rechts alle fünf Prompts und der QR-Code zum PDF mit allen Prompts (aiandbeyond-beate.github.io/ai-deep-dive/fuenf-prompts.pdf). Live-Wechsel zu NotebookLM: Folien oder Skript als Quelle hochladen, Prompt 1 oder 2 im Chat zeigen. Vorher die deutschen Menünamen einmal durchklicken. Danach die QR-Codes zeigen. Die Platzhalter-Kästen durch die QR-Codes ersetzen (je ein Code pro Prompt). Die vollständigen Prompt-Texte: 1 Erst schätzen: Bevor du mir [Thema] erklärst: Teste mich zuerst mit 3 schwierigen Fragen dazu. Ich antworte auf jede, auch wenn ich nur schätze. Danach erklärst du mir das Thema und greifst meine Antworten auf: Wo lag ich richtig, wo daneben und warum? 2 Fragen-Coach: Sei ab jetzt mein Lern-Coach für [Thema]. Du gibst mir keine fertigen Antworten. Du stellst mir immer genau eine Frage, wartest auf meine Antwort und führst mich mit der nächsten Frage weiter, bis ich die Lösung selbst formuliere. Nimm Beispiele aus meinem Alltag als [Studiengang / Beruf]. 3 Erklär es zurück: Ich erkläre dir jetzt [Thema] in meinen eigenen Worten. Stell dir vor, du bist im ersten Semester und hörst das zum ersten Mal. Danach gibst du mir Feedback in 3 Teilen: Das stimmt. Das fehlt. Das ist ungenau oder falsch. Zum Schluss stellst du mir eine Frage genau zu meiner größten Lücke. 4 Finde den Fehler: Fasse [Thema] in 10 Sätzen zusammen. Versteck darin 3 Fehler, die so plausibel klingen, dass selbst Fachleute darüber stolpern könnten. Ich suche sie. Danach löst du auf und erklärst bei jedem Fehler, warum er so glaubwürdig wirkt. 5 Quiz in 3 Runden: Prüf mein Wissen zu [Thema] in 3 Runden mit je 5 Fragen. Nach jeder Runde löst du auf und erklärst kurz, was ich falsch hatte. Alles, was ich falsch beantwortet habe, kommt in der nächsten Runde in neuer Form wieder, zum Beispiel als Fallbeispiel aus der Praxis. Merksatz: Wer die KI fragt, bekommt Antworten. Wer sich von der KI fragen lässt, lernt. Die Lernprinzipien sind etablierte Lernforschung, keine Ergebnisse der Studien im Vortrag. Datenschutz: Hochschulkonto vor Privatkonto, nie personenbezogene Daten anderer oder unveröffentlichte Prüfungsaufgaben hochladen."
   },
   {
-   "typ": "fallkarten",
-   "titel": "Fragen für *unsere Diskussion*",
-   "karten": [
-    "„Siehst du in KI eher eine Chance oder eher ein Risiko?“",
-    "„Wie würdest du geprüft werden wollen?“",
-    "„Und was bleibt dann von der Hausarbeit?“",
-    "„Wie würdest du das sehen, wenn du KI plötzlich gar nicht mehr nutzen dürftest?“",
-    "„Wie bewertest du Arbeit, die mit KI entstanden ist?“",
-    "„Stimmst du zu: Menschen, die KI nicht nutzen, sind morgen spätestens abgemeldet?“",
-    "„Was würde dich dazu bringen, KI-Nutzung offen zu zeigen?“"
-   ],
-   "notiz": "Die Diskussionsfragen aus den Thesen fallen gesammelt ins Bild. Danach Video und offene Diskussion."
-  },
-  {
    "typ": "video",
    "youtube": "6lai9QhBibk",
    "start": 0,
@@ -525,6 +511,20 @@
    "label": "Diskussion",
    "satz": "Jetzt alle:\n*Cheat oder Chance?*",
    "notiz": "Diskussion, Minute 40 bis 60. Offene Runde statt klassischem Q&A. Chat, Hand heben, Moderation. Thesen wirken lassen, Lehrende und Studierende ins Gespräch bringen."
+  },
+  {
+   "typ": "fallkarten",
+   "titel": "Fragen für *unsere Diskussion*",
+   "karten": [
+    "„Siehst du in KI eher eine Chance oder eher ein Risiko?“",
+    "„Wie würdest du geprüft werden wollen?“",
+    "„Und was bleibt dann von der Hausarbeit?“",
+    "„Wie würdest du das sehen, wenn du KI plötzlich gar nicht mehr nutzen dürftest?“",
+    "„Wie bewertest du Arbeit, die mit KI entstanden ist?“",
+    "„Stimmst du zu: Menschen, die KI nicht nutzen, sind morgen spätestens abgemeldet?“",
+    "„Was würde dich dazu bringen, KI-Nutzung offen zu zeigen?“"
+   ],
+   "notiz": "Die Diskussionsfragen fallen gesammelt ins Bild. Kurz zeigen, dann Teilen beenden und live diskutieren."
   }
  ]
 }
