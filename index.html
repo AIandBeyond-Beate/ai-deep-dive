@@ -908,6 +908,13 @@
 .xb-text .xb-unter { font-size:32px; font-weight:600; color:#fff; margin:-8px 0 26px; }
 .xb-text .xb-hinweis { font-size:22px; font-weight:400; color:var(--lilac-300); margin-top:30px; line-height:1.4; }
 
+/* Screenshot mit Link: Klick aufs Bild öffnet die Seite in neuem Tab, Folie bleibt stehen */
+.slide.active .xb-link { pointer-events:auto; cursor:pointer; }
+.xb-rahmen { display:flex; align-items:center; justify-content:center; max-width:100%; max-height:100%; }
+.xb-link { display:block; position:relative; }
+.xb-link img { display:block; transition: box-shadow .3s, transform .3s; }
+.xb-link:hover img { box-shadow:0 0 70px rgba(225,75,232,.85); transform:scale(1.015); }
+
 </style>
 </head>
 <body>
@@ -1948,9 +1955,9 @@ window.__EFFEKTE.push(function (TYP) {
     } catch (e) {} };
   function naviTon() {
     if (window.__pruef) return; try { const A = ctx(), t = A.currentTime;
-      stoss(A, t + 0.8, .35, 'lowpass', 600, .8, .25);                                   // Aufprall
-      stoss(A, t + 0.8, .5, 'highpass', 4500, 1, .14);                                    // Splittern
-      [3100, 4200, 5300, 3700, 6100, 4800].forEach((f, k) => ton(A, t + 0.82 + k * .045 + Math.random() * .03, f, f * .97, .35, .03, 'triangle'));   // Glasklirren
+      stoss(A, t + 0.9, .35, 'lowpass', 600, .8, .25);                                   // Aufprall
+      stoss(A, t + 0.9, .5, 'highpass', 4500, 1, .14);                                    // Splittern
+      [3100, 4200, 5300, 3700, 6100, 4800].forEach((f, k) => ton(A, t + 0.92 + k * .045 + Math.random() * .03, f, f * .97, .35, .03, 'triangle'));   // Glasklirren
       [1.6, 2.1, 2.4, 2.7].forEach((v) => { for (let k = 0; k < 3; k++) stoss(A, t + v + k * .05, .12, 'bandpass', 2500 + Math.random() * 1500, .8, .09); });   // Papierrascheln
     } catch (e) {}
   }
@@ -2006,7 +2013,7 @@ window.__EFFEKTE.push(function (TYP) {
     if (e.key === 'Home') { cur = 0; step = 0; anwenden(); }
     if (e.key === 'n' || e.key === 'N') { const n = $('notiz'); n.classList.toggle('an'); n.textContent = slides[cur].dataset.notiz || '(keine Notiz)'; }
   });
-  stage.addEventListener('click', weiter);
+  stage.addEventListener('click', (e) => { if (e.target.closest && e.target.closest('a[href]')) return; weiter(); });
   $('weiter').addEventListener('click', (e) => { e.stopPropagation(); weiter(); });
   const skal = () => { const s = Math.min(innerWidth/1920, innerHeight/1080); stage.style.transform = `translate(-50%,-50%) scale(${s})`; };
   addEventListener('resize', skal); skal();
