@@ -180,19 +180,6 @@
    "notiz": "Nulllinie ist Gruppe B (Kontrollgruppe): übt mit Buch und Notizen. Gruppe A übt mit normalem ChatGPT (GPT Base, ohne Schutzmechanismen). Dritte Gruppe: GPT Tutor, gibt nur Hinweise. +48 % und +127 %: Die Ergebnisse (laut Abstract: Noten) beim Üben mit KI-Zugang waren besser als in Gruppe B. Das sagt etwas über die Leistung mit KI, nicht über die Menge an Aufgaben. -17 %: Im späteren Test ohne KI schnitt die ChatGPT-Gruppe 17 % schlechter ab als Gruppe B. Tutor-Gruppe: im Test etwa gleich wie Gruppe B, also kein Schaden, aber auch kein Gewinn. Peer-reviewed Feldexperiment, Mathematik. Quelle: papers.ssrn.com/abstract=4895486, Wharton-Zusammenfassung. Was genau mit Noten gemessen wurde (Punkte pro Übungsrunde), steht in der Wharton-Zusammenfassung nicht, nur im Paper. Klicks: A beim Üben, C beim Üben, A im Test, C im Test. Die Balken zeigen jeweils B (Nulllinie = 100) gegen die Gruppe, schematisch nach den Prozentwerten."
   },
   {
-   "typ": "statement",
-   "duenn": [
-    "Die Anstrengung"
-   ],
-   "fett": [
-    "ist das Lernen."
-   ],
-   "unter": "Wer sie auslagert, behält nur das Ergebnis",
-   "sofort": true,
-   "gehirn": true,
-   "notiz": "Roter Faden des Talks. Eine Pause lassen. Wer die Anstrengung komplett auslagert, hat das Ergebnis, aber kein Verständnis dazu. Alles erscheint ohne Klick, das Gehirn schwitzt und bebt: Lernen ist echte Denkarbeit und darf sich anstrengend anfühlen."
-  },
-  {
    "typ": "wechsel",
    "titel": "Mit guter Didaktik *geht mehr.*",
    "sub": "Harvard, Physik-Kurs, 194 Studierende. Jede:r lernt beide Wege.",
