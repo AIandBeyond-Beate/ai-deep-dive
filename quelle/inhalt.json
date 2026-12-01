@@ -329,29 +329,7 @@
      "text": "Folien und zehn Minuten Vortrag"
     }
    ],
-   "titel2": "Was *dann* zählt",
-   "neu": [
-    {
-     "tag": "Format 1",
-     "titel": "Gespräch",
-     "text": "Erklär mir, wie du darauf gekommen bist.",
-     "unten": "Verstehen wird hörbar."
-    },
-    {
-     "tag": "Format 2",
-     "titel": "Werkstück",
-     "text": "Etwas, das in der echten Welt funktionieren muss.",
-     "unten": "Ergebnis statt Text."
-    },
-    {
-     "tag": "Format 3",
-     "titel": "Prozess",
-     "text": "Wie du mit KI gearbeitet hast, ist die Leistung.",
-     "unten": "Weg statt Abgabe."
-    }
-   ],
-   "fazit": "Die Frage ist nicht mehr: *Hast du es gemacht?* Sondern: *Hast du es verstanden?*",
-   "notiz": "Beim Aufruf: sechs klassische Prüfungsformate. Klick 1: Der Scanner läuft drüber, auf jede Karte kommt der Stempel KI kann das. Klick 2: Die Karten fallen weg, es erscheint Was dann zählt mit Gespräch, Werkstück und Prozess. Klick 3: Fazit. Danach die zwei Belege (Hagen und Lernstudien)."
+   "notiz": "Beim Aufruf: sechs klassische Prüfungsformate. Klick 1: Der Scanner läuft drüber, auf jede Karte kommt der Stempel KI kann das. Danach die zwei Belege (Hagen und Lernstudien)."
   },
   {
    "typ": "raw",
